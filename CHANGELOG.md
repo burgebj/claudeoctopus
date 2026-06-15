@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- **Council now includes `agy` in provider allow-list and auto expansion.** All 6 provider-list sites updated so `--providers auto` seats agy and explicit `--providers=agy` passes validation.
+- **Pre-create session results/logs/plans dirs before provider seat dispatch.** Council/codex/agy seats write into `$RESULTS_DIR` during dispatch and crash if the directory is missing.
+
 ## [9.45.0] - 2026-06-14
 
 ### Added
